@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Md Nazmul Islam | Embedded Systems &amp; Web Developer</title>
+  <meta name="description" content="Md Nazmul Islam, CSE student at Daffodil International University. Embedded systems and web developer." />
+  <meta name="theme-color" content="#06070b" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Md Nazmul Islam | Embedded Systems &amp; Web Developer" />
+  <meta property="og:description" content="CSE student at Daffodil International University building ESP32-S3 voice devices and web tools." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306070b'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%238b7cff'%3ENI%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <noscript><p class="nojs">This portfolio uses JavaScript and WebGL. Md Nazmul Islam, CSE student at Daffodil International University, embedded systems and web developer. GitHub: github.com/ronynazmul · LinkedIn: linkedin.com/in/md-nazmul-islam-rony</p></noscript>
+  <div id="preloader"><span>MD NAZMUL ISLAM</span><i></i></div>
+  <div id="glow" aria-hidden="true"></div>
+  <div id="progress"></div>
+  <div id="ring" aria-hidden="true"></div>
+  <canvas id="hero3d" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#top" class="logo">Nazmul<b>.</b></a>
+    <div class="nav-soc"><a data-social="github" target="_blank" rel="noopener noreferrer">GitHub</a><a data-social="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- 3D stage: hero, about, what I do -->
+    <section class="stage hero" id="top">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello! I'm</p>
+          <h1 data-split>MD NAZMUL<br /><em>ISLAM</em></h1>
+          <p class="sub"><span id="role">Embedded Systems &amp; Web Developer</span></p>
+          <p class="sub2">CSE student at Daffodil International University</p>
+          <div class="cta">
+            <a class="btn solid" href="#work">View my work</a>
+            <a class="btn" data-social="github" target="_blank" rel="noopener noreferrer">GitHub <i>↗</i></a>
+            <a class="btn" data-social="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn <i>↗</i></a>
+          </div>
+        </div>
+        <div class="scroll-hint"><i></i>Scroll</div>
+      </div>
+    </section>
+
+    <section class="stage about" id="about">
+      <div class="wrap">
+        <div class="panel reveal">
+          <p class="kicker">About me</p>
+          <h2>Building where hardware meets software.</h2>
+          <p>I'm a second-semester Computer Science and Engineering student at Daffodil International University. I build voice-enabled devices on the ESP32-S3 and web tools that run in the browser, using C, Python and JavaScript.</p>
+          <ul class="facts">
+            <li><b>Education</b>BSc candidate, CSE (DIU)</li>
+            <li><b>Focus</b>Embedded systems and web development</li>
+            <li><b>Currently</b>Building Akhi, a personal AI assistant</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage skills" id="skills">
+      <div class="wrap">
+        <p class="kicker">What I do</p>
+        <div class="cards2">
+          <article class="panel reveal">
+            <h3>Embedded</h3>
+            <p>I program ESP32-S3 boards and I2S microphones to build voice-enabled devices, using C and Arduino with Python alongside.</p>
+            <div class="chips"><span>C</span><span>Python</span><span>ESP32-S3</span><span>Arduino</span><span>INMP441 I2S Mic</span><span>VS Code</span><span>Code::Blocks</span></div>
+          </article>
+          <article class="panel reveal">
+            <h3>Web</h3>
+            <p>I build responsive front-ends and connect them to public REST APIs, the Gemini API and Supabase.</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ReactJS</span><span>Tailwind CSS</span><span>REST APIs</span><span>Gemini API</span><span>Supabase</span><span>Git/GitHub</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cover">
+      <section class="journey" id="journey">
+        <div class="wrap narrow">
+          <h2 class="big">Education <em>&amp;</em><br />journey</h2>
+          <div class="timeline">
+            <div class="tl-line"><i id="jline"></i></div>
+            <div class="tl-item"><span>Foundation</span><div><h4>Computer Science &amp; Engineering</h4><h5>Daffodil International University</h5><p>Building a base in C programming, problem solving and the fundamentals of computing.</p></div></div>
+            <div class="tl-item"><span>Practice</span><div><h4>Programming Lab</h4><h5>DIU</h5><p>Built a menu-driven Bus Reservation System in C.</p></div></div>
+            <div class="tl-item"><span>Now</span><div><h4>Embedded &amp; web projects</h4><h5>Self-driven</h5><p>Working on Akhi, a personal AI assistant on ESP32-S3, alongside web tools deployed on Vercel.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="work-pin">
+          <div class="work-head wrap"><h2 class="big">My <em>work</em></h2><div class="bar"><i id="workBar"></i></div></div>
+          <div class="track" id="track"></div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true"><div class="mq-track"><span>C</span><span>Python</span><span>JavaScript</span><span>ReactJS</span><span>Tailwind CSS</span><span>ESP32-S3</span><span>Arduino</span><span>Gemini API</span><span>Supabase</span><span>Git/GitHub</span><span>C</span><span>Python</span><span>JavaScript</span><span>ReactJS</span><span>Tailwind CSS</span><span>ESP32-S3</span><span>Arduino</span><span>Gemini API</span><span>Supabase</span><span>Git/GitHub</span></div></div>
+
+      <div class="marquee rev" aria-hidden="true"><div class="mq-track"><span>Embedded</span><span>ESP32-S3</span><span>I2S Audio</span><span>Gemini API</span><span>REST APIs</span><span>Supabase</span><span>Vercel</span><span>Open Source</span><span>Embedded</span><span>ESP32-S3</span><span>I2S Audio</span><span>Gemini API</span><span>REST APIs</span><span>Supabase</span><span>Vercel</span><span>Open Source</span></div></div>
+
+      <section class="tech" id="tech">
+        <canvas id="tech3d" aria-label="Floating spheres labelled with the technologies I use"></canvas>
+        <h2 class="big tech-title">My <em>tech stack</em></h2>
+      </section>
+
+      <section class="contact" id="contact">
+        <canvas id="knot3d" aria-hidden="true"></canvas>
+        <div class="wrap narrow">
+          <p class="kicker">Contact</p>
+          <h2 class="huge">Let's work<br />together<em>.</em></h2>
+          <div class="c-grid">
+            <div><h6>University</h6><p>Daffodil International University</p></div>
+            <div><h6>Role</h6><p>CSE student<br />Embedded systems &amp; web developer</p></div>
+            <div><h6>Social</h6><a class="c-link" data-social="github" target="_blank" rel="noopener noreferrer">GitHub <i>↗</i></a><a class="c-link" data-social="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn <i>↗</i></a></div>
+          </div>
+        </div>
+        <button id="toTop" aria-label="Back to top">↑</button>
+        <footer>Designed and developed by <b>Md Nazmul Islam</b> · 2026</footer>
+      </section>
+    </div>
+  </main>
+
+  <script src="engine.js"></script>
+  <script src="character.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
